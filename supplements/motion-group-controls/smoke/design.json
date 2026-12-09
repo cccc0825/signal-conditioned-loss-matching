@@ -1,0 +1,30 @@
+{
+  "records": [
+    "MELFA_range0.5_seed6",
+    "MELFA_range1.4_seed0",
+    "MELFA_range1.4_seed10",
+    "MELFA_range1.4_seed5"
+  ],
+  "train_records": [
+    "MELFA_train_0",
+    "MELFA_train_1",
+    "MELFA_train_2",
+    "MELFA_train_3",
+    "MELFA_train_4",
+    "MELFA_train_7",
+    "MELFA_train_8"
+  ],
+  "rows": [
+    527,
+    527,
+    520,
+    132
+  ],
+  "bin_counts": [
+    1123,
+    643,
+    643,
+    1122
+  ],
+  "renamings_checked": 24
+}

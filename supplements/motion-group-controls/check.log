@@ -1,0 +1,8 @@
+7 pilot splits reproduced; largest squared-residual discrepancy 2.55351295663786e-13
+G independent replay of first, middle and last trial OK
+C independent replay of first, middle and last trial OK
+W independent replay of first, middle and last trial OK
+G true beats 960 mean 0.2389131460302118 old shuffle or better 59
+C true beats 966 mean 0.23837510846497287 old shuffle or better 45
+W true beats 949 mean 0.23825876009991215 old shuffle or better 75
+checks complete

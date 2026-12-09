@@ -4,6 +4,10 @@ Research code and frozen evaluation inputs for the paper **Signal-Conditioned Lo
 
 The study asks when matching a loss-related kernel better translates into better robot inverse-dynamics prediction. It retains the loss-matching analysis and uses training-record cross-fitted residuals together with local velocity/acceleration energy to condition dictionary selection. The prediction model remains state-only kernel ridge regression (KRR).
 
+## Supplementary motion-group controls
+
+[Code, processed MELFA inputs, and results for all 2,997 trials](supplements/motion-group-controls/README.md) are available for the post-review analysis of motion grouping on the four previously evaluated recordings.
+
 ## Reproduce the reported evaluation
 
 Download and extract the GitHub ZIP, then open a terminal in the extracted repository folder. Alternatively:

@@ -1,0 +1,52 @@
+{
+  "MELFA_train.npz": {
+    "path": "data/MELFA_train.npz",
+    "sha256": "acb51f22d78b38a2c4f4ce47a1c212faa3c2b725ee32ab8a762d28d7862ed979",
+    "in_original_freeze": true
+  },
+  "MELFA_holdout.npz": {
+    "path": "data/MELFA_holdout.npz",
+    "sha256": "64502bdbd139fb15577e1f5f7b4a7392ada2ff3fd02572be39d6bd8f3cbb2a50",
+    "in_original_freeze": false
+  },
+  "MELFA_pilot.npz": {
+    "path": "results/MELFA_pilot.npz",
+    "sha256": "31b48a0225ea2241c611f2dd5aaad36a7cd914822350a242094be0a2fc91a693",
+    "in_original_freeze": true
+  },
+  "MELFA_target.npz": {
+    "path": "results/MELFA_target.npz",
+    "sha256": "45e170e45ab40125632e4d409a516d356c2fa8d64064cc75b58eed99e1ad26f8",
+    "in_original_freeze": true
+  },
+  "final_method_choices.json": {
+    "path": "config/final_method_choices.json",
+    "sha256": "43859e7ed968804d0bf91a9d88d3a0f222b947302c650d284628e8f26b8e7f82",
+    "in_original_freeze": true
+  },
+  "centered_0.npy": {
+    "path": "results/selections/MELFA/centered_0.npy",
+    "sha256": "ec23d8db68a275a80f581e5ecec798b3f80f6f5eb2ac4e41809432a9558f45e5",
+    "in_original_freeze": true
+  },
+  "random_bins_0.npy": {
+    "path": "results/selections/MELFA/random_bins_0.npy",
+    "sha256": "8a307f2cae5c71db8e8614045a3c26f757e402aef0a92b9505530b24768081ca",
+    "in_original_freeze": true
+  },
+  "signal_task_0.npy": {
+    "path": "results/selections/MELFA/signal_task_0.npy",
+    "sha256": "869430fd650ccb0c4b92c03e23078bf083dce6ffe78ef0fc20aa060b3a61ba45",
+    "in_original_freeze": true
+  },
+  "signal_static_0.npy": {
+    "path": "results/selections/MELFA/signal_static_0.npy",
+    "sha256": "6664310eac192e979324611cc5e3e011cb7d49ce2b6ab599b4045bdb97aff618",
+    "in_original_freeze": true
+  },
+  "residual_only_0.npy": {
+    "path": "results/selections/MELFA/residual_only_0.npy",
+    "sha256": "34f54b54537073cc191b8258592d85789cbf4e5fbb607922f515e94f082edc28",
+    "in_original_freeze": true
+  }
+}
